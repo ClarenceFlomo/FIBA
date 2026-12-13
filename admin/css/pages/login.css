@@ -1,0 +1,6 @@
+@import url("../../../css/style.css");
+@import url("../../../css/admin.css");
+
+.admin-login-wrap {
+  min-height: 100vh;
+}

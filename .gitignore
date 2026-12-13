@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+uploads/
+images/uploads/
+database/StudentManagementsystem.sql
+npm-debug.log*
+*.log

@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* About page overrides */
+.inner-hero {
+  background-position: center 38%;
+}

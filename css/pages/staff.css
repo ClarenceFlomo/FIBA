@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* Staff page overrides */
+.staff-card img {
+  object-position: center top;
+}

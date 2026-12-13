@@ -1,0 +1,32 @@
+@import url("../../../css/style.css");
+@import url("../../../css/admin.css");
+
+.content-thumbnail {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+}
+
+.gallery-thumbnail {
+  width: 72px;
+  height: 48px;
+  object-fit: cover;
+}
+
+.admin-content-main {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.admin-preview-notice {
+  min-height: 1.5rem;
+  color: var(--admin-muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 575.98px) {
+  .admin-content-main {
+    padding: 22px 14px;
+  }
+}

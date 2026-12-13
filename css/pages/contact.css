@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* Contact page overrides */
+.contact-band {
+  min-height: 520px;
+}

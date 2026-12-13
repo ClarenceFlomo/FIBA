@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* News page overrides */
+.news-feature {
+  border-left: 4px solid var(--blue);
+}

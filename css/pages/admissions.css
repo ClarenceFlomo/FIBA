@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* Admissions page overrides */
+.admission-list {
+  color: var(--ink);
+}

@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* Academics page overrides */
+.inner-hero-academic {
+  background-position: center 42%;
+}

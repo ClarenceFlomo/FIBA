@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* Gallery page overrides */
+.gallery-grid {
+  min-height: 390px;
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquiries | FIBA Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/pages/messages.css">
+</head>
+<body class="admin-page">
+  <nav class="site-nav">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a class="brand-lockup" href="dashboard.html"><span class="brand-mark">F<span>.</span></span><span><strong>FIRST BAPTIST</strong><small>ADMIN · ENQUIRIES</small></span></a>
+      <div class="d-flex gap-2"><a class="btn btn-outline-primary btn-sm" href="dashboard.html">Dashboard</a></div>
+    </div>
+  </nav>
+  <main class="admin-main">
+    <div class="alert alert-danger d-none" role="alert" data-api-status></div>
+    <p class="eyebrow blue">ADMINISTRATION</p>
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+      <h1 class="display-title mb-0">Website enquiries</h1>
+      <a class="btn btn-outline-primary" href="content.html">Manage content</a>
+    </div>
+    <section class="mb-4" aria-labelledby="admission-summary-title">
+      <h2 class="h3 mb-3" id="admission-summary-title">Applicant totals</h2>
+      <div class="row g-3" id="admission-counts" aria-live="polite"></div>
+    </section>
+    <section class="admission-import mb-4" aria-labelledby="import-title">
+      <h2 class="h4" id="import-title">Import applicants</h2>
+      <p class="mb-3">Upload a CSV or Excel (.xlsx) file. Required columns: Student Name, Guardian Name, Email, Class Applied. Date of Birth, Gender, Status, Phone, and Message are optional.</p>
+      <form id="admission-import-form" class="d-flex flex-wrap gap-2 align-items-end">
+        <div>
+          <label class="form-label" for="admission-import-file">Applicant file (max 5 MB)</label>
+          <input class="form-control" id="admission-import-file" name="file" type="file" accept=".csv,.xlsx" required>
+        </div>
+        <button class="btn btn-primary" type="submit">Import applicants</button>
+      </form>
+    </section>
+    <label class="form-label" for="enquiry-search">Filter enquiries</label>
+    <input class="form-control mb-4" id="enquiry-search" type="search" placeholder="Search all enquiries">
+    <section class="mb-5">
+      <h2 class="h3 mb-3">Admissions applications <span class="text-muted fs-6" id="admission-result-count"></span></h2>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle admin-table">
+          <thead><tr><th>Received</th><th>Student</th><th>Date of birth</th><th>Gender</th><th>Class</th><th>Guardian</th><th>Contact</th><th>Application status</th><th>View</th></tr></thead>
+          <tbody id="admission-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section>
+      <h2 class="h3 mb-3">Contact messages</h2>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle admin-table">
+          <thead><tr><th>Received</th><th>Name</th><th>Contact</th><th>Message</th><th>Status</th></tr></thead>
+          <tbody id="contact-rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <dialog class="applicant-dialog" id="applicant-dialog" aria-labelledby="applicant-dialog-title">
+    <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
+      <h2 class="h3 mb-0" id="applicant-dialog-title">Applicant details</h2>
+      <button class="btn-close" type="button" aria-label="Close applicant details" data-close-applicant></button>
+    </div>
+    <dl id="applicant-details" class="applicant-details"></dl>
+  </dialog>
+  <script src="js/admin-api.js"></script>
+  <script src="js/pages/messages.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+@import url("../style.css");
+
+/* Home page overrides */
+.hero-section {
+  isolation: isolate;
+}
